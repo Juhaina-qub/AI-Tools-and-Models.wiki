@@ -1,3 +1,6 @@
+AWS re:Invent 2024, held in Las Vegas from December 2–6, featured groundbreaking announcements in cloud computing, AI, and enterprise solutions.
+
+
 Amazon introduced Amazon Nova, a new generation of foundation models (FMs) designed for advanced AI applications. These models deliver state-of-the-art performance in text, image, and video tasks, offering affordability and efficiency via Amazon Bedrock. 
 
  

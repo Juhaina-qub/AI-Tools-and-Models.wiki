@@ -76,14 +76,14 @@ Supports sellers, advertisers, and enterprises with advanced tools.
 
 AWS has announced the general availability of the AWS Trainium2 instances, designed to deliver enhanced performance and cost efficiency for training and deploying large AI models, including large language models (LLMs) and foundation models (FMs). The key highlights of this release include: 
 
-> Trn2 Instances: These offer 30-40% better price performance than the previous GPU-based instances (EC2 P5e/P5en). They feature 16 Trainium2 chips, providing 20.8 peak petaflops of compute power, ideal for training models with billions of parameters. 
+* Trn2 Instances: These offer 30-40% better price performance than the previous GPU-based instances (EC2 P5e/P5en). They feature 16 Trainium2 chips, providing 20.8 peak petaflops of compute power, ideal for training models with billions of parameters. 
 
-> Trn2 UltraServers: These are new instances that interconnect four Trn2 servers using ultra-fast NeuronLink interconnect, offering up to 83.2 petaflops of compute. This enables faster training and inference, particularly for models with trillions of parameters. 
+* Trn2 UltraServers: These are new instances that interconnect four Trn2 servers using ultra-fast NeuronLink interconnect, offering up to 83.2 petaflops of compute. This enables faster training and inference, particularly for models with trillions of parameters. 
 
-> Project Rainier: AWS is collaborating with Anthropic to build the world’s largest AI compute cluster, an UltraCluster of Trn2 UltraServers, designed for training models at exaflop scale. 
+* Project Rainier: AWS is collaborating with Anthropic to build the world’s largest AI compute cluster, an UltraCluster of Trn2 UltraServers, designed for training models at exaflop scale. 
 
-> Trainium3 Chips: AWS introduced Trainium3, the next-gen AI chip, which will offer 4x more performance than Trn2 UltraServers. These chips will be available by late 2025. 
+* Trainium3 Chips: AWS introduced Trainium3, the next-gen AI chip, which will offer 4x more performance than Trn2 UltraServers. These chips will be available by late 2025. 
 
-> Neuron Software: AWS is also offering the Neuron SDK, which helps developers optimize models for the Trainium2 chip. The SDK supports frameworks like JAX and PyTorch and integrates with the Hugging Face model hub. 
+* Neuron Software: AWS is also offering the Neuron SDK, which helps developers optimize models for the Trainium2 chip. The SDK supports frameworks like JAX and PyTorch and integrates with the Hugging Face model hub. 
 
 Trainium2 instances are available in the US East (Ohio) region, with more regions coming soon. Trn2 UltraServers are currently in preview. 

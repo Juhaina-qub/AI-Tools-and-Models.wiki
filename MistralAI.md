@@ -41,4 +41,4 @@ Pixtral Large is ideal for tasks requiring detailed visual-text reasoning, such 
 
 * Multimodal multilingual OCR and reasoning. 
 
- 
+ Test

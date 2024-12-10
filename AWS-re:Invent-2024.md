@@ -70,7 +70,11 @@ Enhanced product recommendations, shopping guides, and video understanding for u
 
 Supports sellers, advertisers, and enterprises with advanced tools. 
 
+**Comparison**
 
+![image](https://github.com/user-attachments/assets/3a7e1190-7cab-49cc-9102-90380fbd6180)
+
+Amazon is going to bring Nova-powered AI experiences through Rufus in the shopping app and Alexa, its voice assistant. As for benchmarks, well, Amazon’s Nova Pro model doesn’t outrank flagship models like Claude 3.5 Sonnet (New) and GPT-4o, but it’s very competitive. 
 
 # AWS Trainium2 Instances 
 

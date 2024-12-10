@@ -7,3 +7,105 @@ The "12 Days of OpenAI" is a series of livestream events running from December 5
 * ChatGPT Updates: ChatGPT Pro has been launched, featuring advanced capabilities. A Christmas-themed interface with a "Santa-inspired" voice mode and design is expected​.
 
 * Upcoming Models:  is rumoured to be working on "Orion," a successor to GPT-4, trained with advanced synthetic data.
+
+
+# o1 Reasoning Model 
+
+The OpenAI o1 series introduces a reasoning-focused AI model designed to handle complex tasks in areas such as science, coding, and mathematics. Here's a summary: 
+
+**Key Features: **
+
+* Reasoning Capabilities: 
+
+* * Excels in problem-solving, particularly in science, math, and coding. 
+
+* * Achieved 83% accuracy in IMO qualifiers and the 89th percentile in Codeforces coding competitions. 
+
+* Model Variants: 
+
+* * o1-preview: Early version focused on reasoning tasks. 
+
+* * o1-mini: Cost-effective and optimized for coding, 80% cheaper than o1-preview. 
+
+* * o1 (Full Version): Faster, more accurate, and supports advanced features like image processing and structured outputs. 
+
+* Safety Enhancements: 
+
+* * New safety mechanisms reduce vulnerabilities to jailbreaking and align outputs with ethical guidelines. 
+
+* Subscriptions: 
+
+* * ChatGPT Plus/Team Users: Access to o1 models at a lower rate. 
+
+* * ChatGPT Pro (00/month): Unlimited access to the most capable models, including a new "o1 pro mode." 
+
+* Future Plans: 
+
+* * API availability with enhanced features (e.g., function calling, web browsing). 
+
+* * Broader access across platforms like ChatGPT Free users. 
+
+ 
+
+**Use Cases: **
+
+* Annotating research data (e.g., cell sequencing). 
+
+* Developing quantum physics formulas. 
+
+* Debugging and generating complex code efficiently. 
+
+
+# chatGPT Pro 
+
+ChatGPT Pro is a premium subscription plan that provides enhanced access to OpenAI's models and tools. It includes: 
+
+* Unlimited use of advanced models like OpenAI o1, o1-mini, GPT-4o. 
+
+* Exclusive access to the o1 pro mode, which delivers more compute-intensive, high-quality responses. 
+
+* Future updates with productivity-focused features. 
+
+ 
+
+**Why choose ChatGPT Pro? **
+
+* To unlock advanced capabilities for tackling complex problems. 
+
+* Access premium features unavailable in free or standard plans. 
+
+* Guaranteed priority access and scalability for intensive use. 
+
+**How does it work? **
+
+* Users subscribe via the ChatGPT platform with a credit or debit card. 
+
+* A monthly billing model is used (no annual plans available). 
+
+* Offers seamless, unrestricted access to premium models while adhering to OpenAI’s Terms of Use (e.g., no reselling, no abusive automation). 
+
+**When to subscribe? **
+
+* Ideal for users needing advanced AI capabilities, continuous access, or premium support. 
+
+* Subscription is flexible; you can cancel anytime, effective the day after the billing period ends. 
+
+# Sora 
+ 
+Sora is OpenAI's flagship AI video generator, introduced as a "research preview" in February 2024. It specializes in creating high-quality, motion-rich videos with visual clarity and features a new "Turbo mode" to enhance generation speed. Sora aims to balance creative output with robust safety measures, positioning itself as a powerful tool for artists and video creators. 
+
+
+**How It Works **
+
+Sora leverages advanced generative AI techniques to produce videos. It was made available to a select group of industry experts and artists during its development phase to prioritize features and enhance safeguards against misuse (e.g., generating misinformation or illegal content). 
+
+**What Happened to Sora?** 
+
+In late November 2024, a group of early testers leaked Sora on HuggingFace, citing frustration with OpenAI's slow rollout and claiming they were being used as "PR puppets" in a process termed "art washing." OpenAI swiftly revoked access for all users and reiterated that participation in the alpha was voluntary, with no obligation to use or promote the tool. The leak led OpenAI to remove Sora's public availability temporarily. 
+
+**When Will It Relaunch? **
+
+Sora remains in the research preview phase, with no confirmed public release date yet. OpenAI is focused on refining safety measures while continuing to engage artists through grants, events, and programs. Industry speculation suggests Sora might be among the announcements in OpenAI's ongoing "12 Days of OpenAI" event. 
+
+ 
+ 

@@ -1,6 +1,3 @@
-# Amazon Nova
-
-
 Amazon introduced Amazon Nova, a new generation of foundation models (FMs) designed for advanced AI applications. These models deliver state-of-the-art performance in text, image, and video tasks, offering affordability and efficiency via Amazon Bedrock. 
 
  

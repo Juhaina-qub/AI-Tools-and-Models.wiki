@@ -1,6 +1,7 @@
 AWS re:Invent 2024, held in Las Vegas from December 2–6, featured groundbreaking announcements in cloud computing, AI, and enterprise solutions.
 
 
+# Amazon Nova
 Amazon introduced Amazon Nova, a new generation of foundation models (FMs) designed for advanced AI applications. These models deliver state-of-the-art performance in text, image, and video tasks, offering affordability and efficiency via Amazon Bedrock. 
 
  
@@ -53,7 +54,7 @@ Supports sellers, advertisers, and enterprises with advanced tools.
 
 
 
-#AWS Trainium2 Instances 
+# AWS Trainium2 Instances 
 
 AWS has announced the general availability of the AWS Trainium2 instances, designed to deliver enhanced performance and cost efficiency for training and deploying large AI models, including large language models (LLMs) and foundation models (FMs). The key highlights of this release include: 
 

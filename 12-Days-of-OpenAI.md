@@ -13,7 +13,7 @@ The "12 Days of OpenAI" is a series of livestream events running from December 5
 
 The OpenAI o1 series introduces a reasoning-focused AI model designed to handle complex tasks in areas such as science, coding, and mathematics. Here's a summary: 
 
-**Key Features: **
+**Key Features:**
 
 * Reasoning Capabilities: 
 
@@ -47,7 +47,7 @@ The OpenAI o1 series introduces a reasoning-focused AI model designed to handle 
 
  
 
-**Use Cases: **
+**Use Cases:**
 
 * Annotating research data (e.g., cell sequencing). 
 
@@ -68,7 +68,7 @@ ChatGPT Pro is a premium subscription plan that provides enhanced access to Open
 
  
 
-**Why choose ChatGPT Pro? **
+**Why choose ChatGPT Pro?**
 
 * To unlock advanced capabilities for tackling complex problems. 
 
@@ -76,7 +76,7 @@ ChatGPT Pro is a premium subscription plan that provides enhanced access to Open
 
 * Guaranteed priority access and scalability for intensive use. 
 
-**How does it work? **
+**How does it work?**
 
 * Users subscribe via the ChatGPT platform with a credit or debit card. 
 
@@ -84,7 +84,7 @@ ChatGPT Pro is a premium subscription plan that provides enhanced access to Open
 
 * Offers seamless, unrestricted access to premium models while adhering to OpenAI’s Terms of Use (e.g., no reselling, no abusive automation). 
 
-**When to subscribe? **
+**When to subscribe?**
 
 * Ideal for users needing advanced AI capabilities, continuous access, or premium support. 
 
@@ -95,7 +95,7 @@ ChatGPT Pro is a premium subscription plan that provides enhanced access to Open
 Sora is OpenAI's flagship AI video generator, introduced as a "research preview" in February 2024. It specializes in creating high-quality, motion-rich videos with visual clarity and features a new "Turbo mode" to enhance generation speed. Sora aims to balance creative output with robust safety measures, positioning itself as a powerful tool for artists and video creators. 
 
 
-**How It Works **
+**How It Works**
 
 Sora leverages advanced generative AI techniques to produce videos. It was made available to a select group of industry experts and artists during its development phase to prioritize features and enhance safeguards against misuse (e.g., generating misinformation or illegal content). 
 
@@ -103,7 +103,7 @@ Sora leverages advanced generative AI techniques to produce videos. It was made 
 
 In late November 2024, a group of early testers leaked Sora on HuggingFace, citing frustration with OpenAI's slow rollout and claiming they were being used as "PR puppets" in a process termed "art washing." OpenAI swiftly revoked access for all users and reiterated that participation in the alpha was voluntary, with no obligation to use or promote the tool. The leak led OpenAI to remove Sora's public availability temporarily. 
 
-**When Will It Relaunch? **
+**When Will It Relaunch?**
 
 Sora remains in the research preview phase, with no confirmed public release date yet. OpenAI is focused on refining safety measures while continuing to engage artists through grants, events, and programs. Industry speculation suggests Sora might be among the announcements in OpenAI's ongoing "12 Days of OpenAI" event. 
 

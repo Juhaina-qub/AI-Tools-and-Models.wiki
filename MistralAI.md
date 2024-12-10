@@ -1,7 +1,7 @@
 # Pixtral Large 
 Pixtral Large is a 124-billion parameter multimodal model built on Mistral Large 2. It excels in understanding visual and textual data, such as documents, charts, and natural images, while retaining the strong text-only performance of its predecessor. 
 
-**Key Features: **
+**Key Features:**
 
 * Performance: Frontier-class, state-of-the-art results in tasks like MathVista, DocVQA, and VQAv2. 
 
@@ -17,7 +17,7 @@ Pixtral Large is a 124-billion parameter multimodal model built on Mistral Large
 
 * Use Cases: Ideal for chart reasoning, document understanding, and advanced OCR tasks across languages. 
 
-**Why is Pixtral Large significant? **
+**Why is Pixtral Large significant?**
 
 Pixtral Large demonstrates cutting-edge capabilities in multimodal AI, making it a powerful tool for research, enterprise applications, and solving real-world problems. Its advancements enable it to: 
 

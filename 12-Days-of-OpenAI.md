@@ -107,5 +107,62 @@ In late November 2024, a group of early testers leaked Sora on HuggingFace, citi
 
 Sora remains in the research preview phase, with no confirmed public release date yet. OpenAI is focused on refining safety measures while continuing to engage artists through grants, events, and programs. Industry speculation suggests Sora might be among the announcements in OpenAI's ongoing "12 Days of OpenAI" event. 
 
+
+# Canvas: A New Way to Write and Code with ChatGPT
  
- 
+Canvas is a powerful new interface designed to extend ChatGPT’s capabilities for writing and coding projects. Unlike the traditional chat interface, Canvas enables collaborative editing, allowing users to create, refine, and manage projects alongside ChatGPT in real-time.
+
+**Key Features**
+
+* Contextual Collaboration: Highlight specific sections for targeted feedback or suggestions.
+* Inline Edits: ChatGPT acts as a copy editor or code reviewer, offering direct, actionable recommendations.
+* Shortcut Menu: Perform quick actions like debugging code, adjusting document length, or adding final polish.
+* Version Control: Restore previous iterations of your work using the back button.
+* Triggering Canvas: Automatically opens when ChatGPT detects a project scenario or through the prompt “use canvas.”
+
+**Writing in Canvas**
+
+Canvas offers tools for improving writing clarity, structure, and tone.
+
+`Writing Shortcuts`
+* Suggest Edits: Inline feedback and improvement suggestions.
+* Adjust Length: Make content shorter or longer based on need.
+* Change Reading Level: Tailor content for different audiences, from Kindergarten to Graduate School.
+* Final Polish: Enhance grammar, consistency, and clarity.
+* Add Emojis: Insert emojis for emphasis or context.
+
+
+**Coding in Canvas**
+
+Canvas is ideal for iterative coding workflows, offering better transparency and control over revisions.
+
+`Coding Shortcuts`
+* Review Code: Inline suggestions to improve structure and functionality.
+* Add Logs: Insert print statements for debugging.
+* Add Comments: Enhance code readability with explanatory comments.
+* Fix Bugs: Identify and resolve errors in the code.
+* Port Code: Translate code into different languages, including Python, JavaScript, Java, and more.
+
+
+**Training the Model to Collaborate**
+
+Canvas leverages GPT-4o, trained to operate as a creative and technical collaborator. The model opens a Canvas for suitable tasks and adapts to user needs with the following core behaviors:
+
+* Triggering Canvas for complex writing or coding tasks.
+* Making targeted edits or full rewrites based on context.
+* Providing inline critiques and suggestions.
+
+_Model Training Highlights_
+
+* Canvas Trigger Accuracy:
+  * Writing: Improved trigger accuracy to 83%.
+  * Coding: Achieved 94% trigger accuracy, reducing unnecessary Canvas openings.
+* Targeted Edits vs. Full Rewrites: Ensures edits align with user interactions, improving targeted editing by 18%.
+* Comment Quality: Enhanced accuracy (30%) and quality (16%) for generated comments through human evaluation and synthetic data training.
+
+**Future Enhancements**
+
+Canvas is currently in beta and will evolve based on user feedback. Plans include:
+
+* Expanded Accessibility: Rolling out globally to ChatGPT Free Users after beta testing.
+* Enhanced Features: Introducing more intuitive tools for writing and coding tasks.

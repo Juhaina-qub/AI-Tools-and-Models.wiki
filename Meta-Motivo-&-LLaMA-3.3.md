@@ -74,7 +74,7 @@ This version offers improved efficiency, contextual understanding, and accuracy 
 
 | Feature | LLaMA 3.3| OpenAI GPT-4 | Anthropic Claude |
 |---------|------------|------------------|-------------------------------------|
-|Primary Focus|Efficient, real-time NLP applications|General-purpose NLP tasks|
+|Primary Focus|Efficient, real-time NLP applications|General-purpose NLP tasks|Large-scale NLP research|
 |Technology| Transformer-based model | Transformer-based model | Transformer-based model |
 |Applications| Chatbots, content creation, search | Advanced NLP, creativity, chatbots | Safe conversational agents |
 

@@ -1,15 +1,8 @@
-The "12 Days of OpenAI" is a series of livestream events running from December 5, 2024, over 12 weekdays. Each day features announcements or demonstrations of new tools, models, and features. Highlights so far include:
+The "12 Days of OpenAI" is a series of livestream events running from December 5, 2024, across 12 weekdays. Each day features announcements and demonstrations of new tools, models, and features.
 
-* Sora AI: OpenAI's video generation model, previously in research preview, is now available. It enables text-to-video generation, video enhancement, and creative blending of assets​.
+# Key Announcements
 
-* Reinforcement Fine-Tuning Research Program: It is expanding access to its fine-tuning research program, inviting enterprises and researchers to explore complex AI tasks​.
-
-* ChatGPT Updates: ChatGPT Pro has been launched, featuring advanced capabilities. A Christmas-themed interface with a "Santa-inspired" voice mode and design is expected​.
-
-* Upcoming Models:  is rumoured to be working on "Orion," a successor to GPT-4, trained with advanced synthetic data.
-
-
-# o1 Reasoning Model 
+## o1 Reasoning Model 
 
 The OpenAI o1 series introduces a reasoning-focused AI model designed to handle complex tasks in areas such as science, coding, and mathematics. Here's a summary: 
 
@@ -17,35 +10,33 @@ The OpenAI o1 series introduces a reasoning-focused AI model designed to handle 
 
 * Reasoning Capabilities: 
 
-* * Excels in problem-solving, particularly in science, math, and coding. 
+ * Excels in problem-solving, particularly in science, math, and coding. 
 
-* * Achieved 83% accuracy in IMO qualifiers and the 89th percentile in Codeforces coding competitions. 
+ * Achieved 83% accuracy in IMO qualifiers and the 89th percentile in Codeforces coding competitions. 
 
 * Model Variants: 
 
-* * o1-preview: Early version focused on reasoning tasks. 
+ * o1-preview: Early version focused on reasoning tasks. 
 
-* * o1-mini: Cost-effective and optimized for coding, 80% cheaper than o1-preview. 
+ * o1-mini: Cost-effective and optimized for coding, 80% cheaper than o1-preview. 
 
-* * o1 (Full Version): Faster, more accurate, and supports advanced features like image processing and structured outputs. 
+ * o1 (Full Version): Faster, more accurate, and supports advanced features like image processing and structured outputs. 
 
 * Safety Enhancements: 
 
-* * New safety mechanisms reduce vulnerabilities to jailbreaking and align outputs with ethical guidelines. 
+ * New safety mechanisms reduce vulnerabilities to jailbreaking and align outputs with ethical guidelines. 
 
 * Subscriptions: 
 
-* * ChatGPT Plus/Team Users: Access to o1 models at a lower rate. 
+ * ChatGPT Plus/Team Users: Access to o1 models at a lower rate. 
 
-* * ChatGPT Pro (00/month): Unlimited access to the most capable models, including a new "o1 pro mode." 
+ * ChatGPT Pro (00/month): Unlimited access to the most capable models, including a new "o1 pro mode." 
 
 * Future Plans: 
 
-* * API availability with enhanced features (e.g., function calling, web browsing). 
+ * API availability with enhanced features (e.g., function calling, web browsing). 
 
-* * Broader access across platforms like ChatGPT Free users. 
-
- 
+ * Broader access across platforms like ChatGPT Free users. 
 
 **Use Cases:**
 
@@ -55,6 +46,53 @@ The OpenAI o1 series introduces a reasoning-focused AI model designed to handle 
 
 * Debugging and generating complex code efficiently. 
 
+## Sora 
+ 
+OpenAI's flagship video generation model, previously in research preview, was relaunched on the 3rd day of the "12 Days of OpenAI" event.
+
+* Capabilities: Text-to-video generation, video enhancement, and creative asset blending.
+
+* Turbo Mode: Speeds up video generation with high motion quality and visual clarity.
+
+* Usage: Ideal for artists, video creators, and industries requiring high-quality, motion-rich videos.
+
+* Status Update: After a temporary removal due to leaks, Sora has relaunched with enhanced safeguards and expanded artist engagement programs.
+
+**How It Works**
+
+Sora leverages advanced generative AI techniques to produce videos. Initially made available to a select group of industry experts and artists during its development phase, OpenAI prioritized feature refinement and safeguards against misuse (e.g., generating misinformation or illegal content).
+
+**What Happened to Sora?**
+
+In late November 2024, a group of early testers leaked Sora on HuggingFace, citing frustration with OpenAI's slow rollout and claiming they were being used as "PR puppets" in a process termed "art washing." OpenAI swiftly revoked access for all users and reiterated that participation in the alpha was voluntary, with no obligation to use or promote the tool. This led OpenAI to temporarily remove Sora's public availability.
+
+**When Will It Relaunch?**
+
+Sora officially relaunched during the "12 Days of OpenAI" event with refined safety measures and expanded artist engagement programs. OpenAI continues to work on further improving its capabilities while supporting creative industries through grants, events, and other initiatives.
+
+## o3 and o3-mini
+
+Building on the success of the o1 series, the o3 models excel in dynamic problem-solving and complex scenario analysis.
+
+**Key Features:**
+
+* Enhanced multimodal capabilities: Analyze text, images, and structured data.
+
+* Advanced contextual reasoning for long-form content.
+
+* Integrated fine-tuning options for enterprise tasks.
+
+**Model Variants:**
+
+* o3-preview: Advanced beta release for exploratory tasks.
+
+* o3-mini: Cost-efficient for lightweight but complex applications.
+
+**Availability:**
+
+* Enterprise API access for beta testers starting January 2025.
+
+* Planned integration with ChatGPT Pro and Teams.
 
 # chatGPT Pro 
 
@@ -65,8 +103,6 @@ ChatGPT Pro is a premium subscription plan that provides enhanced access to Open
 * Exclusive access to the o1 pro mode, which delivers more compute-intensive, high-quality responses. 
 
 * Future updates with productivity-focused features. 
-
- 
 
 **Why choose ChatGPT Pro?**
 
@@ -90,24 +126,6 @@ ChatGPT Pro is a premium subscription plan that provides enhanced access to Open
 
 * Subscription is flexible; you can cancel anytime, effective the day after the billing period ends. 
 
-# Sora 
- 
-Sora is OpenAI's flagship AI video generator, introduced as a "research preview" in February 2024. It specializes in creating high-quality, motion-rich videos with visual clarity and features a new "Turbo mode" to enhance generation speed. Sora aims to balance creative output with robust safety measures, positioning itself as a powerful tool for artists and video creators. 
-
-
-**How It Works**
-
-Sora leverages advanced generative AI techniques to produce videos. It was made available to a select group of industry experts and artists during its development phase to prioritize features and enhance safeguards against misuse (e.g., generating misinformation or illegal content). 
-
-**What Happened to Sora?** 
-
-In late November 2024, a group of early testers leaked Sora on HuggingFace, citing frustration with OpenAI's slow rollout and claiming they were being used as "PR puppets" in a process termed "art washing." OpenAI swiftly revoked access for all users and reiterated that participation in the alpha was voluntary, with no obligation to use or promote the tool. The leak led OpenAI to remove Sora's public availability temporarily. 
-
-**When Will It Relaunch?**
-
-Sora remains in the research preview phase, with no confirmed public release date yet. OpenAI is focused on refining safety measures while continuing to engage artists through grants, events, and programs. Industry speculation suggests Sora might be among the announcements in OpenAI's ongoing "12 Days of OpenAI" event. 
-
-
 # Canvas: A New Way to Write and Code with ChatGPT
  
 Canvas is a powerful new interface designed to extend ChatGPT’s capabilities for writing and coding projects. Unlike the traditional chat interface, Canvas enables collaborative editing, allowing users to create, refine, and manage projects alongside ChatGPT in real-time.
@@ -130,7 +148,6 @@ Canvas offers tools for improving writing clarity, structure, and tone.
 * Change Reading Level: Tailor content for different audiences, from Kindergarten to Graduate School.
 * Final Polish: Enhance grammar, consistency, and clarity.
 * Add Emojis: Insert emojis for emphasis or context.
-
 
 **Coding in Canvas**
 
@@ -166,3 +183,4 @@ Canvas is currently in beta and will evolve based on user feedback. Plans includ
 
 * Expanded Accessibility: Rolling out globally to ChatGPT Free Users after beta testing.
 * Enhanced Features: Introducing more intuitive tools for writing and coding tasks.
+
